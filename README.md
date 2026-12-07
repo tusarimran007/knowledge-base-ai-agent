@@ -2,6 +2,10 @@
 
 An automated AI Agent built with **Make.com** that monitors incoming queries from Google Sheets, retrieves relevant knowledge base context from Google Docs, generates intelligent responses using **Google Gemini AI**, and automatically delivers them via Gmail.
 
+
+
+![Workflow Diagram](Knowledge%20base%20training%20workflow.png)
+
 ## ⚙️ How It Works (Workflow)
 
 1. **Trigger (Google Sheets - Watch New Rows):** Monitors a connected Google Sheet for new rows/queries every 15 minutes.
